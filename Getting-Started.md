@@ -8,7 +8,7 @@ All arguments are parsed when the getter method is called to avoid parsing unnec
 ### Getter methods
 _Kotlin:_
 ```kotlin
-object Main {
+object Kotlin {
     @JvmStatic
     fun main(args: Array<String>) {
         val parsed = ArgLib.parse(args)
