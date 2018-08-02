@@ -42,7 +42,7 @@ public class Java {
 ```
 If an expected argument is not given or if it's malformed, a `null` will be returned.
 
-### Default values
+### Local Default Values
 ArgLib also allows default values to be specified to avoid null values. Default values can't be `null`.
 ```kotlin
 parsed.getInteger("intArg", 128)
