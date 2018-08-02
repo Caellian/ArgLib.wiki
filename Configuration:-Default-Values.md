@@ -1,0 +1,4 @@
+What differentiates ArgLib from most other argument parsing libraries is the simplicity of its configuration.
+
+While you can specify a default value every time you're using a getter method it's far more convenient to use global defaults when you know you'll be using the same default value every time you need to access argument value. Global defaults are one of the things parser configuration can be used for. Parser configuration is stored in `ParserConfiguration` object. Defaults are basically a `String` to `String` `HashMap` in `ParserConfiguration` class named `defaults`. `defaults` map can be accessed directly from `ParserConfiguration` object in both Kotlin and Java.
+### Configuration: Defaults
