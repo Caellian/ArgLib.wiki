@@ -5,7 +5,7 @@ ArgLib can parse all primitives, Strings (obviously), `BigInteger` and `BigDecim
 
 All of above are accessed using getter methods contained within `ParsedArguments` object.
 All arguments are parsed when the getter method is called to avoid parsing unnecessary arguments.
-### Getter methods
+### Getter Methods
 ```kotlin
 object Kotlin {
     @JvmStatic
